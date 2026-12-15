@@ -1,0 +1,8 @@
+{
+  "name": "COMP 351 | Database Management Systems Studio",
+  "description": "Interactive database management systems learning studio covering 30 lectures, 15 PostgreSQL labs, 4 visual 2D/3D studios, semester project tracking, and formative assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

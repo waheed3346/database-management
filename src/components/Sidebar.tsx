@@ -39,7 +39,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <p className="mt-2 text-xs text-[#b4d0d9] leading-relaxed">
               Database Management Systems
               <br />
-              Prof. Dr. Imran Javaid
+              Naveed Ahmad
             </p>
           </div>
 
